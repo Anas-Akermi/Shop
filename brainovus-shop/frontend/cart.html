@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Brainovus Shop</title>
+        <link rel="icon" type="images/png" href="images/logo2.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html"><h2 class="logo">Brainovus<span>.</span></h2></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="cart.html">Cart<i class="bi bi-cart3"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="kok">
+    <main class="container py-5">
+        <h1 class="text-center fw-bold mb-5"><i class="bi bi-cart3"></i> Shopping Cart</h1>
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+                <div id="cart-container"></div>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                    <h4 id="total" class="fw-bold mb-0">Total: 0 DT</h4>
+                    <div class="d-flex gap-2">
+                        <a href="index.html" class="btn btn-outline-dark"><i class="bi bi-arrow-left"></i>Continue Shopping</a>
+                        <button id="checkout-btn" class="btn btn-dark"><i class="bi bi-check-circle"></i>Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    </section>
+    <script src="js/cart.js"></script>
+</body>
+</html>
